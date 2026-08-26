@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SmileCare - aplicație web pentru cabinet stomatologic">
+  <title>SmileCare | Cabinet Stomatologic</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="toast" class="toast" role="status"></div>
+
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="logo" href="#acasa"><span>✦</span> SmileCare</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Deschide meniul">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#acasa">Acasă</a>
+        <a href="#servicii">Servicii</a>
+        <a href="#echipa">Echipă</a>
+        <a href="#preturi">Prețuri</a>
+        <a href="#programare">Programare</a>
+        <a href="#despre">Despre</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="auth-area">
+        <button class="btn btn-outline" id="loginBtn">Login</button>
+        <button class="btn btn-primary hidden" id="logoutBtn">Logout</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. ACASA -->
+    <section id="acasa" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">CABINET STOMATOLOGIC • BRAȘOV</span>
+          <h1>Zâmbet sănătos.<br><span>Încredere în fiecare zi.</span></h1>
+          <p>Servicii stomatologice moderne, într-un spațiu prietenos, cu planuri de tratament explicate clar și tehnologie digitală.</p>
+          <div class="hero-actions">
+            <a href="#programare" class="btn btn-primary">Programează-te</a>
+            <a href="#servicii" class="btn btn-ghost">Descoperă serviciile</a>
+          </div>
+          <div class="stats">
+            <div><strong>12+</strong><span>ani experiență</span></div>
+            <div><strong>8.000+</strong><span>pacienți</span></div>
+            <div><strong>4.9/5</strong><span>rating mediu</span></div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="tooth-art">🦷</div>
+          <div class="floating-card top">✓ Sterilizare certificată</div>
+          <div class="floating-card bottom">★ Îngrijire personalizată</div>
+          <div class="doctor-mini">
+            <div class="avatar">DR</div>
+            <div><strong>Dr. Andrei Popescu</strong><small>Medic stomatolog</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SERVICII -->
+    <section id="servicii" class="section section-light">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">02 • SERVICII</span>
+          <h2>Tot ce ai nevoie pentru sănătatea orală</h2>
+          <p>De la prevenție și igienizare până la tratamente complexe, construim soluția potrivită pentru fiecare pacient.</p>
+        </div>
+        <div class="cards service-grid">
+          <article class="card service-card"><span class="icon">🪥</span><h3>Profilaxie</h3><p>Igienizare profesională, detartraj, airflow și recomandări pentru rutina de acasă.</p></article>
+          <article class="card service-card"><span class="icon">✨</span><h3>Estetică dentară</h3><p>Albire, fațete și reconstrucții estetice pentru un zâmbet natural și armonios.</p></article>
+          <article class="card service-card"><span class="icon">🦷</span><h3>Implantologie</h3><p>Planificare digitală și soluții moderne pentru înlocuirea dinților lipsă.</p></article>
+          <article class="card service-card"><span class="icon">🩺</span><h3>Endodonție</h3><p>Tratamentul canalelor radiculare cu tehnici precise și atenție la confort.</p></article>
+          <article class="card service-card"><span class="icon">😁</span><h3>Ortodonție</h3><p>Evaluare și tratamente pentru alinierea dinților și corectarea mușcăturii.</p></article>
+          <article class="card service-card"><span class="icon">👶</span><h3>Stomatologie copii</h3><p>Vizite blânde și educative, adaptate vârstei și nevoilor celor mici.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ECHIPA -->
+    <section id="echipa" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">03 • ECHIPA</span>
+          <h2>O echipă care pune pacientul pe primul loc</h2>
+        </div>
+        <div class="team-grid">
+          <article class="team-card"><div class="portrait p1">AP</div><h3>Dr. Andrei Popescu</h3><p>Stomatologie generală & implantologie</p><span>12 ani experiență</span></article>
+          <article class="team-card"><div class="portrait p2">EM</div><h3>Dr. Elena Marinescu</h3><p>Ortodonție & estetică dentară</p><span>9 ani experiență</span></article>
+          <article class="team-card"><div class="portrait p3">IS</div><h3>Dr. Ioana Stoica</h3><p>Stomatologie pediatrică</p><span>7 ani experiență</span></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PRETURI -->
+    <section id="preturi" class="section section-light">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">04 • PREȚURI</span>
+          <h2>Tarife orientative</h2>
+          <p>Prețul final se stabilește după consultație și planul individual de tratament.</p>
+        </div>
+        <div class="price-table">
+          <div><span>Consultație</span><strong>150 lei</strong></div>
+          <div><span>Igienizare completă</span><strong>250 lei</strong></div>
+          <div><span>Albire dentară</span><strong>900 lei</strong></div>
+          <div><span>Obturație</span><strong>250–450 lei</strong></div>
+          <div><span>Coroană ceramică</span><strong>1.800 lei</strong></div>
+          <div><span>Implant dentar</span><strong>3.200 lei</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROGRAMARE -->
+    <section id="programare" class="section appointment-section">
+      <div class="container appointment-grid">
+        <div>
+          <span class="eyebrow">05 • PROGRAMARE</span>
+          <h2>Rezervă o consultație</h2>
+          <p>Completează formularul. În această versiune demonstrativă, solicitarea este salvată local în browser.</p>
+          <div class="check-list">
+            <span>✓ Confirmare rapidă</span><span>✓ Alegi serviciul</span><span>✓ Fără cont obligatoriu</span>
+          </div>
+        </div>
+        <form id="appointmentForm" class="form-card">
+          <label>Nume complet<input id="name" required placeholder="Ex. Maria Ionescu"></label>
+          <label>Email<input id="email" type="email" required placeholder="maria@email.ro"></label>
+          <div class="form-row">
+            <label>Telefon<input id="phone" required placeholder="07xx xxx xxx"></label>
+            <label>Data<input id="date" type="date" required></label>
+          </div>
+          <label>Serviciu
+            <select id="service" required>
+              <option value="">Alege serviciul</option>
+              <option>Consultație</option><option>Igienizare</option><option>Estetică dentară</option>
+              <option>Implantologie</option><option>Endodonție</option><option>Ortodonție</option><option>Stomatologie copii</option>
+            </select>
+          </label>
+          <label>Mesaj<textarea id="message" rows="4" placeholder="Spune-ne pe scurt cu ce te putem ajuta..."></textarea></label>
+          <button class="btn btn-primary full" type="submit">Trimite solicitarea</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 6. DESPRE / BRIEF -->
+    <section id="despre" class="section">
+      <div class="container about-grid">
+        <div>
+          <span class="eyebrow">06 • DESPRE NOI / BRIEF</span>
+          <h2>Un cabinet construit în jurul unei experiențe simple</h2>
+          <p>SmileCare este un concept demonstrativ de cabinet stomatologic orientat spre prevenție, tehnologie și comunicare transparentă.</p>
+          <p><strong>Brief:</strong> aplicația urmărește să prezinte serviciile, echipa, tarifele, programările și datele de contact într-o interfață responsive, ușor de utilizat și potrivită pentru un proiect web modern.</p>
+          <div class="pill-row"><span>Digital</span><span>Empatic</span><span>Transparent</span><span>Responsive</span></div>
+        </div>
+        <div class="about-panel">
+          <h3>De ce SmileCare?</h3>
+          <ul><li>Diagnostic și planificare moderne</li><li>Comunicare clară cu pacientul</li><li>Protocol riguros de igienă</li><li>Programări organizate digital</li><li>Abordare personalizată</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT + MAP -->
+    <section id="contact" class="section section-light">
+      <div class="container contact-grid">
+        <div>
+          <span class="eyebrow">07 • CONTACT</span>
+          <h2>Ne găsești ușor</h2>
+          <div class="contact-list">
+            <p>📍 Str. Republicii 25, Brașov, România</p>
+            <p>📞 <a href="tel:+40268400000">+40 268 400 000</a></p>
+            <p>✉️ <a href="mailto:contact@smilecare.ro">contact@smilecare.ro</a></p>
+            <p>🕒 L–V: 08:00–19:00 • S: 09:00–14:00</p>
+          </div>
+          <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Strada+Republicii+25,+Brasov,+Romania">Deschide în Google Maps ↗</a>
+        </div>
+        <div class="map-wrap">
+          <iframe title="Localizarea cabinetului în Google Maps" src="https://www.google.com/maps?q=Strada%20Republicii%2025%2C%20Brasov%2C%20Romania&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><strong>✦ SmileCare</strong><span>Cabinet stomatologic • Proiect demonstrativ</span></div>
+      <span>© 2026 SmileCare</span>
+    </div>
+  </footer>
+
+  <!-- LOGIN MODAL -->
+  <div class="modal hidden" id="loginModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-box">
+      <button class="modal-close" id="closeModal">×</button>
+      <span class="eyebrow">ACCES PACIENT</span>
+      <h2>Intră în cont</h2>
+      <p>Autentificarea este demonstrativă și folosește localStorage. Nu introduce parole reale.</p>
+      <form id="loginForm">
+        <label>Email<input id="loginEmail" type="email" required placeholder="pacient@email.ro"></label>
+        <label>Parolă<input id="loginPassword" type="password" minlength="4" required placeholder="••••••••"></label>
+        <button class="btn btn-primary full" type="submit">Login</button>
+      </form>
+      <small class="demo-note">Demo: orice email valid + o parolă de minimum 4 caractere.</small>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
